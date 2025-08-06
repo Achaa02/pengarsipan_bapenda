@@ -302,7 +302,12 @@
                     <a href="{{ route('pandawa.index') }}">
                         <i class="bi bi-building"></i> Hotel Pandawa
                     </a>
-                </li>                                                                              
+                </li>     
+                <li>
+                    <a href="{{ route('nasional.index') }}">
+                        <i class="bi bi-building"></i> Hotel Nasional Lore(Napu)
+                    </a>
+                </li>                                                                                              
             </ul>
         </nav>
 

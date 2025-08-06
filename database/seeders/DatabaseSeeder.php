@@ -21,7 +21,7 @@ class DatabaseSeeder extends Seeder
             PertanianSeeder::class,
             VictorySeeder::class,
             PandawaSeeder::class,
-
+            NasionalSeeder::class,
         ]);
     }
 }

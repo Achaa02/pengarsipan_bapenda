@@ -8,6 +8,7 @@ use App\Http\Controllers\NusantaraController;
 use App\Http\Controllers\PertanianController;
 use App\Http\Controllers\VictoryController;
 use App\Http\Controllers\PandawaController;
+use App\Http\Controllers\NasionalController;
 
 
 
@@ -66,3 +67,11 @@ Route::post('/pandawa', [PandawaController::class, 'store'])->name('pandawa.stor
 Route::get('/pandawa/{pandawa}/edit', [PandawaController::class, 'edit'])->name('pandawa.edit');
 Route::put('/pandawa/{pandawa}', [PandawaController::class, 'update'])->name('pandawa.update');
 Route::delete('/pandawa/{pandawa}', [PandawaController::class, 'destroy'])->name('pandawa.destroy');
+
+//nasional
+Route::get('/nasional', [NasionalController::class, 'index'])->name('nasional.index');
+Route::get('/nasional/create', [NasionalController::class, 'create'])->name('nasional.create');
+Route::post('/nasional', [NasionalController::class, 'store'])->name('nasional.store');
+Route::get('/nasional/{nasional}/edit', [NasionalController::class, 'edit'])->name('nasional.edit');
+Route::put('/nasional/{nasional}', [NasionalController::class, 'update'])->name('nasional.update');
+Route::delete('/nasional/{nasional}', [NasionalController::class, 'destroy'])->name('nasional.destroy');
